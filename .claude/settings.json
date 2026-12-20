@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "my-skills": {
+      "source": { "source": "github", "repo": "titanrh/claude-skills" }
+    }
+  },
+  "enabledPlugins": {
+    "my-skills@my-skills": true
+  }
+}
